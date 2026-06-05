@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | DreamEvents</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo" onclick="window.location.href='index.html'">Dream<span>Events</span>.</div>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div class="btn-group">
+                <a href="#signin" class="btn btn-secondary">Login</a>
+                <a href="#signup" class="btn btn-primary">Sign Up</a>
+            </div>
+
+        </ul>
+    </nav>
+
+    <div class="auth-container" style="min-height: 100vh; padding-top: 80px;">
+        <!-- Sliding Auth Container -->
+        <div class="auth-slider-container" id="container">
+
+            <!-- Sign Up Form (Previously signup.html) -->
+            <div class="form-wrapper sign-up-container">
+                <form id="signupForm">
+                    <h1 style="color: var(--primary-color);">Create Account</h1>
+                    <div class="social-container">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <span>or use your email for registration</span>
+
+                    <!-- Inputs with strict validation -->
+                    <div class="form-group" style="width: 100%;">
+                        <input type="text" id="signup-name" placeholder="Name" required />
+                        <span id="name-error"
+                            style="color: red; font-size: 0.8rem; display: none; text-align: left; width: 100%;">Only
+                            alphabets allowed!</span>
+                    </div>
+                    <div class="form-group" style="width: 100%;">
+                        <input type="email" id="signup-email" placeholder="Email" required />
+                    </div>
+                    <div class="form-group" style="width: 100%;">
+                        <input type="password" id="signup-password" placeholder="Password" required />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="margin-top: 15px;">Sign Up</button>
+                </form>
+            </div>
+
+            <!-- Sign In Form (Previously login.html) -->
+            <div class="form-wrapper sign-in-container">
+                <form id="signinForm">
+                    <h1 style="color: var(--primary-color);">Sign In</h1>
+                    <div class="social-container">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-google-plus-g"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <span>or use your account</span>
+
+                    <div class="form-group" style="width: 100%;">
+                        <input type="email" placeholder="Email" required />
+                    </div>
+                    <div class="form-group" style="width: 100%;">
+                        <input type="password" placeholder="Password" required />
+                    </div>
+
+                    <a href="#" style="margin: 15px 0; color: #666; font-size: 0.9rem;">Forgot your password?</a>
+                    <button type="submit" class="btn btn-primary">Sign In</button>
+                </form>
+            </div>
+
+            <!-- Overlay for Transition -->
+            <div class="overlay-container">
+                <div class="overlay">
+                    <div class="overlay-panel overlay-left">
+                        <h1>Welcome Back!</h1>
+                        <p>To keep connected with us please login with your personal info</p>
+                        <button class="btn ghost" id="signIn" style="border: 2px solid white; color: white;">Sign
+                            In</button>
+                    </div>
+                    <div class="overlay-panel overlay-right">
+                        <h1>Hello, Friend!</h1>
+                        <p>Enter your personal details and start journey with us</p>
+                        <button class="btn ghost" id="signUp" style="border: 2px solid white; color: white;">Sign
+                            Up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <!-- Reduced footer for this page or keep standard -->
+        <p style="text-align: center; color: white; padding: 20px;">&copy; 2026 DreamEvents.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>

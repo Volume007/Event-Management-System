@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamEvents | Luxury Event Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Dream<span>Events</span>.</div>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div class="btn-group">
+                <a href="login.html#signin" class="btn btn-secondary">Login</a>
+
+                <a href="login.html#signup" class="btn btn-primary">Sign Up</a>
+
+            </div>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1 class="fade-in">Create Unforgettable Memories</h1>
+        <p class="fade-in" style="animation-delay: 0.3s;">We plan, design, and execute exceptional events tailored to
+            your unique vision.</p>
+        <div class="fade-in" style="animation-delay: 0.6s;">
+            <a href="#booking" class="btn btn-primary">Book Your Event</a>
+            <a href="services.html" class="btn btn-secondary">Explore Services</a>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories reveal">
+        <h2 class="section-title">Our Expertise</h2>
+        <div class="grid-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Wedding">
+                <div class="card-content">
+                    <h3 class="card-title">Weddings</h3>
+                    <p>Make your special day magical with our full-service wedding planning.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Corporate">
+                <div class="card-content">
+                    <h3 class="card-title">Corporate Events</h3>
+                    <p>Professional conferences, seminars, and team building retreats.</p>
+                </div>
+            </div>
+            <div class="card">
+                <!-- Replaced broken image with a classic colorful balloons image -->
+                <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Party">
+
+
+                <div class="card-content">
+                    <h3 class="card-title">Birthday Parties</h3>
+                    <p>Fun and exciting themes for birthdays of all ages.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Concert">
+                <div class="card-content">
+                    <h3 class="card-title">Concerts</h3>
+                    <p>Large scale setup for music festivals and live performances.</p>
+                </div>
+            </div>
+            <!-- New Card 5 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Social">
+                <div class="card-content">
+                    <h3 class="card-title">Social Gatherings</h3>
+                    <p>Elegant setups for anniversaries, reunions, and private dinners.</p>
+                </div>
+            </div>
+            <!-- New Card 6 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                    alt="Gala">
+                <div class="card-content">
+                    <h3 class="card-title">Charity Galas</h3>
+                    <p>Sophisticated planning for fundraisers and high-profile charity events.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="reveal">
+        <h2 class="section-title">Plan Your Event</h2>
+        <div class="form-container">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" name="full_name" placeholder="John Doe" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email" placeholder="john@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" name="phone" id="phone" placeholder="+1 234 567 8900" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Type</label>
+                    <select name="event_type" required>
+                        <option value="">Select Event Type</option>
+                        <option value="wedding">Wedding</option>
+                        <option value="corporate">Corporate</option>
+                        <option value="party">Private Party</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Date</label>
+                    <input type="date" name="event_date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Estimated Budget ($)</label>
+                    <input type="number" name="budget" placeholder="5000" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Submit Enquiry
+                </button>
+
+                <div class="success-message">
+                    Thank you! Your enquiry has been sent. We will contact you shortly.
+                </div>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DreamEvents</h3>
+                <p>Turning your vision into reality. The best event management company for all your needs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 DreamEvents. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
